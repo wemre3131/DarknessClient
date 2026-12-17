@@ -65,7 +65,7 @@ $u="$env:TEMP\darknessclient-install.cmd"; iwr https://raw.githubusercontent.com
 **macOS Terminal / Linux shell:**
 
 ```bash
-f=$(mktemp); curl -fsSL https://raw.githubusercontent.com/wemre3131/DarknessClient/main/install-darknessclient.sh -o "$f" && sh "$f"; rm -f "$f"
+bash <(curl -fsSL "https://raw.githubusercontent.com/wemre3131/DarknessClient/main/install-darknessclient.sh")
 ```
 
 Raw files can also be saved and run directly:
