@@ -2,17 +2,17 @@
 
 A Discord client mod that ships with **every plugin from both [Vencord](https://github.com/Vendicated/Vencord) and [Equicord](https://github.com/Equicord/Equicord)** enabled in one build.
 
-DarknessClient is a downstream fork of Equicord (itself a Vencord fork). It keeps Equicord's plugin set and adds back the four Vencord plugins Equicord does not carry: `EditUsers`, `oneko`, `SpotifyControls`, and `VencordToolbox`. The result is a single client with **380 plugins** available out of the box.
+DarknessClient is a downstream fork of Equicord (itself a Vencord fork). It keeps Equicord's plugin set, adds back the four Vencord plugins Equicord does not carry (`EditUsers`, `oneko`, `SpotifyControls`, and `VencordToolbox`), and ships the new `RPCGame` game picker. The result is a single client with **381 plugins** available out of the box.
 
 ## What is included
 
 | Source | Plugins |
 | --- | --- |
-| `src/plugins/` | 170 directories (Vencord base + 4 ported plugins + core plugins) |
+| `src/plugins/` | 171 directories (Vencord base + 4 ported plugins + core plugins + `RPCGame`) |
 | `src/equicordplugins/` | 207 directories (Equicord exclusives) |
-| **Total registered plugins** | **380** (verified with `pnpm generatePluginJson`) |
+| **Total registered plugins** | **381** (verified with `pnpm generatePluginJson`) |
 
-All 380 plugins are compiled into the bundles and selectable in the Plugins settings tab. They are **not all switched on at once** — upstream marks most plugins `enabledByDefault: false`, and enabling conflicting plugins together can break the client. Enable what you need in settings.
+All 381 plugins are compiled into the bundles and selectable in the Plugins settings tab. They are **not all switched on at once** — upstream marks most plugins `enabledByDefault: false`, and enabling conflicting plugins together can break the client. Enable what you need in settings.
 
 Build targets:
 
@@ -122,7 +122,7 @@ pnpm lint                                      # oxlint
 pnpm buildStandalone                           # desktop build
 pnpm buildWebStandalone                        # web build
 pnpm generatePluginJson /tmp/plugins.json      # enumerate all registered plugins
-node -e "console.log(require('/tmp/plugins.json').length)"  # -> 380
+node -e "console.log(require('/tmp/plugins.json').length)"  # -> 381
 ```
 
 ## Rebranding notes
